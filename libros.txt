@@ -4,3 +4,5 @@ Da Vinci Code
 Electric Circuits
 Envangelion 
 Robin hood
+El loco en javascript
+Sistemas termodinamicos 
